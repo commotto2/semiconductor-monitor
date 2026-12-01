@@ -1,39 +1,4 @@
 {
-  "2026-10-30": {
-    "collected_at_kst": "2026-11-01 08:40:03",
-    "signals": {
-      "SOX": {
-        "close": 10688.8,
-        "change_pct": -7.2,
-        "status": "OK"
-      },
-      "MU": {
-        "close": 884.74,
-        "change_pct": -5.3,
-        "status": "OK"
-      },
-      "NVDA": {
-        "close": 204.64,
-        "change_pct": -4.22,
-        "status": "OK"
-      },
-      "AMD": {
-        "close": 504.8,
-        "change_pct": -10.88,
-        "status": "OK"
-      },
-      "SOXX": {
-        "close": 471.51,
-        "change_pct": -8.24,
-        "status": "OK"
-      },
-      "SMH": {
-        "close": 522.49,
-        "change_pct": -6.98,
-        "status": "OK"
-      }
-    }
-  },
   "2026-11-02": {
     "collected_at_kst": "2026-11-03 11:37:11",
     "signals": {
@@ -695,6 +660,41 @@
       "SMH": {
         "close": 440.06,
         "change_pct": 4.17,
+        "status": "OK"
+      }
+    }
+  },
+  "2026-11-30": {
+    "collected_at_kst": "2026-12-01 18:33:19",
+    "signals": {
+      "SOX": {
+        "close": 9438.71,
+        "change_pct": 2.74,
+        "status": "OK"
+      },
+      "MU": {
+        "close": 690.46,
+        "change_pct": 6.73,
+        "status": "OK"
+      },
+      "NVDA": {
+        "close": 152.55,
+        "change_pct": 1.37,
+        "status": "OK"
+      },
+      "AMD": {
+        "close": 427.78,
+        "change_pct": 0.76,
+        "status": "OK"
+      },
+      "SOXX": {
+        "close": 137.91,
+        "change_pct": 2.86,
+        "status": "OK"
+      },
+      "SMH": {
+        "close": 449.22,
+        "change_pct": 2.08,
         "status": "OK"
       }
     }
