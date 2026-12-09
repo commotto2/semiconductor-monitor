@@ -663,5 +663,40 @@
         "status": "OK"
       }
     }
+  },
+  "2026-12-08": {
+    "collected_at_kst": "2026-12-09 14:00:04",
+    "signals": {
+      "SOX": {
+        "close": 8933.82,
+        "change_pct": -0.65,
+        "status": "OK"
+      },
+      "MU": {
+        "close": 665.15,
+        "change_pct": -1.91,
+        "status": "OK"
+      },
+      "NVDA": {
+        "close": 129.86,
+        "change_pct": -0.77,
+        "status": "OK"
+      },
+      "AMD": {
+        "close": 418.96,
+        "change_pct": -2.27,
+        "status": "OK"
+      },
+      "SOXX": {
+        "close": 130.95,
+        "change_pct": -0.69,
+        "status": "OK"
+      },
+      "SMH": {
+        "close": 422.91,
+        "change_pct": -0.1,
+        "status": "OK"
+      }
+    }
   }
 }
