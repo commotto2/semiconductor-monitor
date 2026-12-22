@@ -1,74 +1,4 @@
 {
-  "2026-11-19": {
-    "collected_at_kst": "2026-11-20 10:52:48",
-    "signals": {
-      "SOX": {
-        "close": 9419.72,
-        "change_pct": -2.41,
-        "status": "OK"
-      },
-      "MU": {
-        "close": 705.27,
-        "change_pct": -1.0,
-        "status": "OK"
-      },
-      "NVDA": {
-        "close": 150.96,
-        "change_pct": -2.89,
-        "status": "OK"
-      },
-      "AMD": {
-        "close": 530.14,
-        "change_pct": 5.31,
-        "status": "OK"
-      },
-      "SOXX": {
-        "close": 141.85,
-        "change_pct": 0.28,
-        "status": "OK"
-      },
-      "SMH": {
-        "close": 459.54,
-        "change_pct": -0.12,
-        "status": "OK"
-      }
-    }
-  },
-  "2026-11-20": {
-    "collected_at_kst": "2026-11-22 09:38:10",
-    "signals": {
-      "SOX": {
-        "close": 8408.59,
-        "change_pct": -10.73,
-        "status": "OK"
-      },
-      "MU": {
-        "close": 594.51,
-        "change_pct": -13.89,
-        "status": "OK"
-      },
-      "NVDA": {
-        "close": 125.53,
-        "change_pct": -14.01,
-        "status": "OK"
-      },
-      "AMD": {
-        "close": 424.39,
-        "change_pct": -13.25,
-        "status": "OK"
-      },
-      "SOXX": {
-        "close": 123.4,
-        "change_pct": -10.55,
-        "status": "OK"
-      },
-      "SMH": {
-        "close": 400.06,
-        "change_pct": -10.6,
-        "status": "OK"
-      }
-    }
-  },
   "2026-11-23": {
     "collected_at_kst": "2026-11-24 13:56:50",
     "signals": {
@@ -694,6 +624,41 @@
       },
       "SMH": {
         "close": 470.61,
+        "change_pct": 0.5,
+        "status": "OK"
+      }
+    }
+  },
+  "2026-12-21": {
+    "collected_at_kst": "2026-12-22 11:22:02",
+    "signals": {
+      "SOX": {
+        "close": 10125.62,
+        "change_pct": -0.67,
+        "status": "OK"
+      },
+      "MU": {
+        "close": 806.37,
+        "change_pct": -6.22,
+        "status": "OK"
+      },
+      "NVDA": {
+        "close": 141.22,
+        "change_pct": 2.5,
+        "status": "OK"
+      },
+      "AMD": {
+        "close": 512.84,
+        "change_pct": 1.12,
+        "status": "OK"
+      },
+      "SOXX": {
+        "close": 148.74,
+        "change_pct": -0.03,
+        "status": "OK"
+      },
+      "SMH": {
+        "close": 469.37,
         "change_pct": 0.5,
         "status": "OK"
       }
